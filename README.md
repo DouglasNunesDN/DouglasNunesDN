@@ -1,16 +1,23 @@
-## Hi there 👋
+### Olá, eu sou o Douglas Nunes 👋
 
-<!--
-**DouglasNunesDN/DouglasNunesDN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Logística & Supply Chain Automotivo (+30 anos) | Análise e Desenvolvimento de Sistemas | Automação & BI**
 
-Here are some ideas to get you started:
+Unindo mais de três décadas de vivência prática na operação de transporte e cadeia de suprimentos (com foco atual no setor automotivo) à engenharia de software, automação de processos administrativos repetitivos e inteligência de dados.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 O que eu construo
+- **Sistemas & Aplicações (ADS):** Soluções web e APIs voltadas para gargalos logísticos reais (JIT/JIS, controle de docas, roteirização e gestão de pátio).
+- **Automação de Rotinas (RPA & Scripts):** Robôs em Python e fluxos automatizados para eliminar tarefas administrativas manuais, conferência de documentos fiscais/transporte e consolidação de planilhas.
+- **Business Intelligence & Data Analytics:** Pipelines ETL, modelagem de dados em SQL e dashboards estratégicos (Power BI / Looker) focados em OTIF, TCO, CPK e indicadores operacionais.
+
+---
+
+### 🛠️ Tecnologias & Ferramentas
+`Python` • `SQL / PostgreSQL` • `Power BI (DAX / M)` • `JavaScript` • `HTML5 / Tailwind CSS` • `Git & GitHub` • `Automação Administrativa`
+
+---
+
+### 🌐 Portfólio & Contato
+- **Portfólio Interativo:** *(em breve)*
+- **LinkedIn:** https:\\www.linkedin.com/in/douglas-nunes-83674590. 
